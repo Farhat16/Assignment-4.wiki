@@ -67,3 +67,16 @@ insert data into a table .
 
 updates existing data within a table .
 
+### DELETE 
+
+delete all records  from a table. the space for the record remain.
+
+### call
+
+call pl/sql or save sub program.
+
+
+ 
+ 
+
+
