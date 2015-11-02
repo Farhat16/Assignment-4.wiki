@@ -37,3 +37,17 @@ ALERT the structure of database .
 ### DROP
 
 delete objects from database
+
+### TRUNCATE
+
+remove all records from a table , including space allocated .
+
+### COMMENT
+
+add comments to the data dictionary 
+
+### RENAME
+
+rename an object.
+
+# DML
