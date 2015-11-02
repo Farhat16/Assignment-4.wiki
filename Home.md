@@ -85,10 +85,10 @@ call pl/sql or save sub progra
 4 . CHAR use static memory allocation 
 aVARCHAR use dynamic allocation .
 
-### DATA types in my SQL.
+#  DATA types in my SQL.
 
  
- ## NUMARIC DATA TYPE 
+ ###  NUMARIC DATA TYPE 
 
 1 INT
 
@@ -110,4 +110,28 @@ aVARCHAR use dynamic allocation .
 
 1 DATE 
 
-2
+2 DATE TIME
+
+3 TIMESTAMP
+
+4 TIME
+
+5 YEAR (M.D)
+
+### String Type
+
+1 CHAR
+
+2 VARCHAR
+
+3 BLOB 
+
+4  TINY BLOB
+
+5 MEDIUMBL OR MIDIUMTEXT
+
+6 LONGABLE
+
+7 ENUM
+
+ 
