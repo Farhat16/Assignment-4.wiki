@@ -14,6 +14,26 @@ SELECT , UPDATE, INSERT STATEMENT.
 it is used to create and modify the structure of  database objects in database .
 
 ### Examples 
+ 
+
+CREATE , ALERT ,ALERT ,DROP statement.
 
 
-CREATE , ALERT ,ALERT ,DROP statement
+### Difference 
+ 
+
+### DDL
+ 
+statement are used to define the database structure or schema .
+
+### create 
+
+to create object in database .
+
+### ALERT
+
+ALERT the structure of database .
+
+### DROP
+
+delete objects from database
