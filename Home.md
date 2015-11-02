@@ -1,0 +1,19 @@
+## name Farhat Shameer
+## ROll no 16
+# DML
+###  Data MANIPULATION language 
+it is used to store modify, delete, insert and update data in database.
+### examples
+SELECT , UPDATE, INSERT STATEMENT.
+ 
+
+# DDL 
+
+### Data definition language 
+
+it is used to create and modify the structure of  database objects in database .
+
+### Examples 
+
+
+CREATE , ALERT ,ALERT ,DROP statement
