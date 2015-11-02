@@ -51,3 +51,19 @@ add comments to the data dictionary
 rename an object.
 
 # DML
+
+
+DATA MANIPULATION LANGUAGE statements are used for managing data within schema objects some examples 
+
+### select 
+
+retrieve data from database .
+
+### INSERT
+
+insert data into a table .
+
+### UPDATE 
+
+updates existing data within a table .
+
