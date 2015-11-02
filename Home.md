@@ -88,7 +88,26 @@ aVARCHAR use dynamic allocation .
 ### DATA types in my SQL.
 
  
- 
- 
+ ## NUMARIC DATA TYPE 
 
+1 INT
 
+2 TINYINT
+
+3 SMALL INT
+
+4 TIME
+
+5 BIGINT 
+
+6 FLOAT(MD)
+
+7 DOUBLE (MD)
+
+8 DECEMAL
+
+## DATE AND TIME TYPES 
+
+1 DATE 
+
+2
