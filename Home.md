@@ -73,9 +73,21 @@ delete all records  from a table. the space for the record remain.
 
 ### call
 
-call pl/sql or save sub program.
+call pl/sql or save sub progra 
+# Difference between CHAR and VCHAR.
 
+1 CHAR used to store character string value of fixed length VARCHAR used to store variable length. alphanumeric data .
 
+2. CHAR has maximum number of character the datatype can hold 255 character VARCHAR has maximum this datatype can hold is up to pre-my sql 5.0.3::255 character shared for row .
+
+3. CHAR 50% faster then VARCHAR. VARCHAR slower then CHAR .
+
+4 . CHAR use static memory allocation 
+aVARCHAR use dynamic allocation .
+
+### DATA types in my SQL.
+
+ 
  
  
 
